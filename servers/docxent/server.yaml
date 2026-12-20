@@ -1,0 +1,19 @@
+name: docxent
+type: remote
+meta:
+  category: real-estate
+  tags:
+    - real-estate
+    - india
+    - land-records
+    - due-diligence
+    - remote
+about:
+  title: DocXent Property Reports
+  description: Property verification reports for agricultural/rural land in Maharashtra, India, from public government records (ownership, mutations, encumbrances, court cases, land-acquisition notices, tenure, maps, legal analysis)
+  icon: https://docxent.com/logo-192.png
+source:
+  project: https://github.com/DocXent-Digi/docxent-mcp
+remote:
+  transport_type: streamable-http
+  url: https://docxent.com/api/mcp
